@@ -245,11 +245,11 @@
 
 ## ⚡ Recent Pulses
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#6](https://github.com/PelleNybe/Hivemind-Predictor/pull/6) in [PelleNybe/Hivemind-Predictor](https://github.com/PelleNybe/Hivemind-Predictor)
-2. 🗣 Commented on [#6](https://github.com/PelleNybe/Hivemind-Predictor/pull/6#issuecomment-7327550759) in [PelleNybe/Hivemind-Predictor](https://github.com/PelleNybe/Hivemind-Predictor)
-3. ❌ Closed PR [#5](https://github.com/PelleNybe/Hivemind-Predictor/pull/5) in [PelleNybe/Hivemind-Predictor](https://github.com/PelleNybe/Hivemind-Predictor)
-4. 🗣 Commented on [#5](https://github.com/PelleNybe/Hivemind-Predictor/pull/5#issuecomment-7327549203) in [PelleNybe/Hivemind-Predictor](https://github.com/PelleNybe/Hivemind-Predictor)
-5. ❌ Closed PR [#4](https://github.com/PelleNybe/Hivemind-Predictor/pull/4) in [PelleNybe/Hivemind-Predictor](https://github.com/PelleNybe/Hivemind-Predictor)
+1. 🗣 Commented on [#39](https://github.com/PelleNybe/Trend-Pulse/pull/39#issuecomment-7492027252) in [PelleNybe/Trend-Pulse](https://github.com/PelleNybe/Trend-Pulse)
+2. 🗣 Commented on [#32](https://github.com/PelleNybe/Trend-Pulse/pull/32#issuecomment-7492014693) in [PelleNybe/Trend-Pulse](https://github.com/PelleNybe/Trend-Pulse)
+3. ❌ Closed PR [#40](https://github.com/PelleNybe/Trend-Pulse/pull/40) in [PelleNybe/Trend-Pulse](https://github.com/PelleNybe/Trend-Pulse)
+4. 🗣 Commented on [#40](https://github.com/PelleNybe/Trend-Pulse/pull/40#issuecomment-7492028851) in [PelleNybe/Trend-Pulse](https://github.com/PelleNybe/Trend-Pulse)
+5. ❌ Closed PR [#39](https://github.com/PelleNybe/Trend-Pulse/pull/39) in [PelleNybe/Trend-Pulse](https://github.com/PelleNybe/Trend-Pulse)
 <!--END_SECTION:activity-->
 
 ---
