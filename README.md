@@ -69,30 +69,73 @@
 ### 🌟 Featured Ventures
 
 <details>
-  <summary><b>🌱 GAP (Green Automated Process)</b></summary>
+  <summary><b>🌱 GAP Ecosystem (GAPdrone &amp; GAPbot)</b></summary>
   <br>
-  A decentralized IoT platform integrating state-of-the-art sensors and AI models. It actively monitors, analyzes, and optimizes resource flows in natural ecosystems.
+  <a href="https://github.com/PelleNybe/CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot"><b>GAP (Green Automated Platform)</b></a> powers autonomous swarm robotics (hexapods &amp; drones) driven by Edge AI (Hailo-8) and ROS 2. Built for EUDR compliance, Industry 5.0, and Dual-Use emergency response for a safer society.
 </details>
 
 <details>
-  <summary><b>🕷️ GAPbot</b></summary>
+  <summary><b>🛡️ QAegis &amp; Post-Quantum Security Suite</b></summary>
   <br>
-  Autonomous hexapod robots engineered to navigate, analyze, and perform complex tasks in unstructured and challenging terrains. GAPbot bridges the gap between software intelligence and physical execution.
+  <a href="https://github.com/PelleNybe/qaegis"><b>QAegis</b></a> (<a href="https://pellenybe.github.io/qaegis">live docs</a>) is a quantum-secured autonomous Edge-AI platform unifying NIST Post-Quantum Cryptography (ML-KEM/ML-DSA/SLH-DSA), adaptive AI firewalls, QRNG Merkle audit logs, PyTorch/ONNX-to-Qubit compilation, and federated QAOA optimization. Companion projects include <a href="https://github.com/PelleNybe/pq-edge-bridge"><b>pq-edge-bridge</b></a> (PQC MQTT &amp; ROS 2/DDS telemetry sidecar), <a href="https://github.com/PelleNybe/qcloak-proxy"><b>qcloak-proxy</b></a> (zero-trust privacy proxy for cloud QPUs), <a href="https://github.com/PelleNybe/cbom-guard"><b>cbom-guard</b></a> (automated PQC AST scanner &amp; CycloneDX 1.6 CBOM generator), and <a href="https://github.com/PelleNybe/qentropyd"><b>qentropyd</b></a> (self-verifying Linux quantum entropy daemon).
 </details>
 
 <details>
-  <summary><b>📈 Crypto MCP Server by Corax CoLAB</b></summary>
+  <summary><b>📈 Autonomous Financial &amp; Crypto AI Suite</b></summary>
   <br>
-  An innovative server solution tailored for real-time cryptocurrency integrations and MCP architectures. Explore the <a href="https://cryptop.coraxcolab.com">live project here</a>.
+  <a href="https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB"><b>Crypto MCP Server by Corax CoLAB</b></a> is an Autonomous Hedge Fund AI Orchestrator featuring Multi-Agent Consensus (Gemini, Claude, OpenAI), Proof-of-Brain logging, Telegram Command Center, and Agentic Backtesting. Additional ventures include <a href="https://github.com/PelleNybe/CryptoPsCryptoFortuneTeller"><b>Crypto P's Crypto Fortune Teller</b></a> (<a href="https://cryptop.coraxcolab.com">live app</a>), <a href="https://github.com/PelleNybe/Trend-Pulse"><b>Trend Pulse</b></a> (multi-agent market intelligence via Redis &amp; Mem0), and <a href="https://github.com/PelleNybe/crypto-momentum-detector"><b>Crypto Momentum Detector</b></a>.
+</details>
+
+<details>
+  <summary><b>🧠 Swarm Intelligence, AI Agents &amp; Growth Platforms</b></summary>
+  <br>
+  <a href="https://github.com/PelleNybe/Hivemind-Predictor"><b>HiveMind Predictor</b></a> simulates parallel social universes using multi-agent LLM models and GraphRAG. <a href="https://github.com/PelleNybe/agent-commit-tracker"><b>Agent Commit Tracker</b></a> (<a href="https://agent-commit-tracker.onrender.com">live app</a>) is an autonomous GitHub App for zero-config AI agent detection and automated PR diff auditing. <a href="https://github.com/PelleNybe/Post-Pilot"><b>PostPilot</b></a> is an open-source multi-platform AI audience growth engine built with Next.js, NestJS, and Temporal.
 </details>
 
 <br/>
 
-<p align="center">
-  <a href="https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=Crypto-MCP-Server---by-Corax-CoLAB&amp;theme=radical&amp;show_icons=true&amp;v=1" alt="Crypto MCP Server Repo"  loading="lazy" />
-  </a>
-</p>
+<table align="center" style="border:none; width: 100%;">
+  <tr>
+    <td align="center" width="50%" style="border:none;">
+      <a href="https://github.com/PelleNybe/CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot&amp;theme=radical&amp;show_icons=true&amp;v=1">
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot&amp;theme=default&amp;show_icons=true&amp;v=1">
+          <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot&amp;theme=radical&amp;show_icons=true&amp;v=1" width="100%" alt="GAP Ecosystem Repo" loading="lazy" />
+        </picture>
+      </a>
+    </td>
+    <td align="center" width="50%" style="border:none;">
+      <a href="https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=Crypto-MCP-Server---by-Corax-CoLAB&amp;theme=radical&amp;show_icons=true&amp;v=1">
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=Crypto-MCP-Server---by-Corax-CoLAB&amp;theme=default&amp;show_icons=true&amp;v=1">
+          <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=Crypto-MCP-Server---by-Corax-CoLAB&amp;theme=radical&amp;show_icons=true&amp;v=1" width="100%" alt="Crypto MCP Server Repo" loading="lazy" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" style="border:none;">
+      <a href="https://github.com/PelleNybe/qaegis">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=qaegis&amp;theme=radical&amp;show_icons=true&amp;v=1">
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=qaegis&amp;theme=default&amp;show_icons=true&amp;v=1">
+          <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=qaegis&amp;theme=radical&amp;show_icons=true&amp;v=1" width="100%" alt="QAegis Repo" loading="lazy" />
+        </picture>
+      </a>
+    </td>
+    <td align="center" width="50%" style="border:none;">
+      <a href="https://github.com/PelleNybe/pq-edge-bridge">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=pq-edge-bridge&amp;theme=radical&amp;show_icons=true&amp;v=1">
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=pq-edge-bridge&amp;theme=default&amp;show_icons=true&amp;v=1">
+          <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=PelleNybe&amp;repo=pq-edge-bridge&amp;theme=radical&amp;show_icons=true&amp;v=1" width="100%" alt="pq-edge-bridge Repo" loading="lazy" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
