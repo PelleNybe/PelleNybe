@@ -21,7 +21,7 @@
 
 <div align="center">
   <p align="center">
-  <img src="robotics.gif" width="200" align="center" alt="Robotics GIF" loading="lazy">
+  <img src="robotics.gif" width="200" alt="Robotics GIF" loading="lazy">
   </p>
   <h3 align="center">
     <b>Architecting the Future at the Edge of Hardware & Software</b>
@@ -31,15 +31,11 @@
   </p>
 </div>
 
-<br clear="both"/>
-
 <p align="center">
   <a href="https://github.com/PelleNybe" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Profile" loading="lazy" /></a>
-  <a href="https://www.linkedin.com/in/pellenyberg/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn Profile" loading="lazy" /></a>
-  <a href="https://pellenybe.github.io" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-2E8B57?style=for-the-badge&amp;logo=web&amp;logoColor=white" alt="Portfolio Website" loading="lazy" /></a>
+  <a href="https://www.linkedin.com/in/pellenyberg/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn Profile" loading="lazy" /></a>
+  <a href="https://pellenybe.github.io" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-2E8B57?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio Website" loading="lazy" /></a>
 </p>
-
----
 
 ---
 
@@ -47,8 +43,8 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Learning-Web3%20%26%20Blockchain-8A2BE2?style=for-the-badge&amp;logo=ethereum&amp;logoColor=white" alt="Learning Web3 & Blockchain Badge" loading="lazy" />
-  <img src="https://img.shields.io/badge/Building-Autonomous%20Hexapods-FF4500?style=for-the-badge&amp;logo=robot&amp;logoColor=white" alt="Building Autonomous Hexapods Badge" loading="lazy" />
-  <img src="https://img.shields.io/badge/Exploring-Edge%20Computing-00CED1?style=for-the-badge&amp;logo=edge&amp;logoColor=white" alt="Exploring Edge Computing Badge" loading="lazy" />
+  <img src="https://img.shields.io/badge/Building-Autonomous%20Hexapods-FF4500?style=for-the-badge&amp;logo=robotframework&amp;logoColor=white" alt="Building Autonomous Hexapods Badge" loading="lazy" />
+  <img src="https://img.shields.io/badge/Exploring-Edge%20Computing-00CED1?style=for-the-badge&amp;logo=arm&amp;logoColor=white" alt="Exploring Edge Computing Badge" loading="lazy" />
 </div>
 
 ## 🚀 Corax CoLAB
@@ -160,17 +156,17 @@
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git Badge" loading="lazy" />
       <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux Badge" loading="lazy" />
       <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&amp;logo=ubuntu&amp;logoColor=white" alt="Ubuntu Badge" loading="lazy" />
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazon-aws&amp;logoColor=white" alt="AWS Badge" loading="lazy" />
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS Badge" loading="lazy" />
       <img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&amp;logo=google-cloud&amp;logoColor=white" alt="GCP Badge" loading="lazy" />
     </td>
   </tr>
   <tr>
     <td><b>Concepts & Domains</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Edge%20AI-005C8A?style=for-the-badge&amp;logo=artificial-intelligence&amp;logoColor=white" alt="Edge AI Badge" loading="lazy" />
+      <img src="https://img.shields.io/badge/Edge%20AI-005C8A?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="Edge AI Badge" loading="lazy" />
       <img src="https://img.shields.io/badge/IoT-5A2B93?style=for-the-badge&amp;logo=espressif&amp;logoColor=white" alt="IoT Badge" loading="lazy" />
-      <img src="https://img.shields.io/badge/AgTech-2E8B57?style=for-the-badge&amp;logo=greensock&amp;logoColor=white" alt="AgTech Badge" loading="lazy" />
-      <img src="https://img.shields.io/badge/Robotics-FF5722?style=for-the-badge&amp;logo=robot&amp;logoColor=white" alt="Robotics Badge" loading="lazy" />
+      <img src="https://img.shields.io/badge/AgTech-2E8B57?style=for-the-badge&amp;logo=leaflet&amp;logoColor=white" alt="AgTech Badge" loading="lazy" />
+      <img src="https://img.shields.io/badge/Robotics-FF5722?style=for-the-badge&amp;logo=robotframework&amp;logoColor=white" alt="Robotics Badge" loading="lazy" />
     </td>
   </tr>
 </table>
@@ -190,14 +186,14 @@
     <td align="center" width="50%" style="border:none;">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=PelleNybe&amp;show_icons=true&amp;theme=radical&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;v=1">
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=PelleNybe&amp;show_icons=true&amp;theme=radical&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;v=1">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=PelleNybe&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;v=1">
         <img src="https://github-readme-stats-fast.vercel.app/api?username=PelleNybe&amp;show_icons=true&amp;theme=radical&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;v=1" width="100%" alt="GitHub Stats"  loading="lazy" />
       </picture>
     </td>
     <td align="center" width="50%" style="border:none;">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PelleNybe&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;v=1">
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PelleNybe&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;v=1">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PelleNybe&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;v=1">
         <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PelleNybe&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;v=1" width="100%" alt="Top Languages"  loading="lazy" />
       </picture>
     </td>
@@ -206,14 +202,14 @@
     <td align="center" width="50%" style="border:none;">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=PelleNybe&amp;theme=radical&amp;hide_border=true&amp;v=1">
-        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=PelleNybe&amp;theme=radical&amp;hide_border=true&amp;v=1">
+        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=PelleNybe&amp;theme=default&amp;hide_border=true&amp;v=1">
         <img src="https://streak-stats.demolab.com/?user=PelleNybe&amp;theme=radical&amp;hide_border=true&amp;v=1" width="100%" alt="GitHub Streak"  loading="lazy" />
       </picture>
     </td>
     <td align="center" width="50%" style="border:none;">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://readme-jokes.vercel.app/api?theme=radical&amp;hideBorder=true&amp;v=1">
-        <source media="(prefers-color-scheme: light)" srcset="https://readme-jokes.vercel.app/api?theme=radical&amp;hideBorder=true&amp;v=1">
+        <source media="(prefers-color-scheme: light)" srcset="https://readme-jokes.vercel.app/api?theme=default&amp;hideBorder=true&amp;v=1">
         <img src="https://readme-jokes.vercel.app/api?theme=radical&amp;hideBorder=true&amp;v=1" width="100%" alt="Jokes Card"  loading="lazy" />
       </picture>
     </td>
@@ -238,8 +234,8 @@
 
 ---
 
-<!-- START_SECTION:waka -->
-<!-- END_SECTION:waka -->
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
 ---
 
@@ -280,7 +276,7 @@
   <p align="center">
     <b>💖 Support my work:</b><br><br>
     <a href="https://github.com/sponsors/PelleNybe"><img src="https://img.shields.io/badge/Sponsor_Me-GitHub_Sponsors-EA4AAA?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Sponsor Me on GitHub" loading="lazy" /></a>
-    <a href="https://buymeacoffee.com/PelleNybe" target="_blank" rel="noopener noreferrer"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 33px !important;width: 140px !important;border-radius:0.5rem"  loading="lazy"></a>
+    <a href="https://buymeacoffee.com/PelleNybe" target="_blank" rel="noopener noreferrer"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="33" loading="lazy"></a>
   </p>
   <p>
     Building the future of physical automation requires community. Feel free to <b>fork</b> 🍴 open-source repositories to experiment or contribute. Let's innovate together!

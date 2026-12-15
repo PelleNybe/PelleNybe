@@ -1,7 +1,7 @@
 name: Latest Blog Posts
 on:
   schedule:
-    - cron: '0 * * * *' # Körs en gång i timmen
+    - cron: '5 */6 * * *' # Körs var 6:e timme (:05 UTC)
   workflow_dispatch:
 
 permissions:

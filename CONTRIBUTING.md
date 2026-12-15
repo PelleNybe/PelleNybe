@@ -1,42 +1,32 @@
 # Contributing to Pelle Nyberg / Corax CoLAB
 
-First off, thank you for considering contributing to Corax CoLAB! It's people like you that make Corax CoLAB such a great tool.
+First off, thank you for considering contributing to this profile repository!
 
-## Where do I go from here?
+## Where to Start
 
-If you've noticed a bug or have a feature request, make one! It's generally best if you get confirmation of your bug or approval for your feature request this way before starting to code.
+If you spot a broken link, outdated workflow, typo, or have an improvement suggestion, please open an issue before making larger changes.
 
-## Fork & create a branch
+## Fork and Create a Branch
 
-If this is something you think you can fix, then fork Corax CoLAB and create a branch with a descriptive name.
+1. Fork this repository and clone your fork locally.
+2. Create a descriptive branch from `main` (for example, `fix/readme-badge` or `docs/update-contributing`).
 
-## Get the test suite running
+## Make Your Changes and Verify
 
-Make sure you have all dependencies installed and the test suite running.
+- Keep changes focused and preserve the existing automated section markers (such as `<!--START_SECTION:waka-->`, `<!--START_SECTION:activity-->`, and `<!-- BLOG-POST-LIST:START -->`).
+- Ensure all Markdown files pass `markdownlint-cli2 "**/*.md"` without warnings or errors.
+- Verify any updated links, badges, or workflow files work as expected.
 
-## Implement your fix or feature
+## Open a Pull Request
 
-At this point, you're ready to make your changes. Feel free to ask for help; everyone is a beginner at first.
+1. Ensure your branch is up to date with `origin/main`.
+2. Push your branch to your fork and open a Pull Request targeting `main`.
+3. Fill out the Pull Request template clearly so the change is easy to review.
 
-## Make a Pull Request
+## Merging a Pull Request (Maintainers)
 
-At this point, you should switch back to your master branch and make sure it's up to date with Corax CoLAB's master branch.
+A Pull Request can be merged into `main` once:
 
-Then update your feature branch from your local copy of master, and push it to your fork!
-
-Finally, go to GitHub and make a Pull Request.
-
-## Keeping your Pull Request updated
-
-If a maintainer asks you to "rebase" your PR, they're saying that a lot of code has changed, and that you need to update your branch so it's easier to merge.
-
-## Merging a PR (maintainers only)
-
-A PR can only be merged into master by a maintainer if:
-
-* It is passing CI.
-* It has been approved by at least two maintainers. If it was a maintainer who opened the PR, only one extra approval is needed.
-* It has no requested changes.
-* It is up to date with current master.
-
-Any maintainer is allowed to merge a PR if all of these conditions are met.
+- All required CI checks (including `Markdown Lint`) pass.
+- There are no unresolved review comments or merge conflicts.
+- The branch is up to date with `main`.

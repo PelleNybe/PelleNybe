@@ -26,16 +26,16 @@ If applicable, add screenshots to help explain your problem.
 
 **Desktop (please complete the following information):**
 
-- OS: [e.g. iOS]
-- Browser [e.g. chrome, safari]
-- Version [e.g. 22]
+- OS: [e.g. Linux, macOS, Windows 11]
+- Browser: [e.g. Chrome, Firefox, Safari]
+- Version: [e.g. latest]
 
 **Smartphone (please complete the following information):**
 
-- Device: [e.g. iPhone6]
-- OS: [e.g. iOS8.1]
-- Browser [e.g. stock browser, safari]
-- Version [e.g. 22]
+- Device: [e.g. Pixel 9, iPhone 16]
+- OS: [e.g. Android 15, iOS 18]
+- Browser: [e.g. Chrome, Safari]
+- Version: [e.g. latest]
 
 **Additional context**
 Add any other context about the problem here.
