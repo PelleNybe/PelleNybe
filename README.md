@@ -293,11 +293,11 @@ Git   0 secs                ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿�
 
 ## ⚡ Recent Pulses
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#304](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB/pull/304) in [PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB)
-2. 🗣 Commented on [#304](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB/pull/304#issuecomment-8048906051) in [PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB)
-3. ❌ Closed PR [#40](https://github.com/PelleNybe/agent-commit-tracker/pull/40) in [PelleNybe/agent-commit-tracker](https://github.com/PelleNybe/agent-commit-tracker)
-4. 🗣 Commented on [#40](https://github.com/PelleNybe/agent-commit-tracker/pull/40#issuecomment-8048649335) in [PelleNybe/agent-commit-tracker](https://github.com/PelleNybe/agent-commit-tracker)
-5. ❌ Closed PR [#39](https://github.com/PelleNybe/agent-commit-tracker/pull/39) in [PelleNybe/agent-commit-tracker](https://github.com/PelleNybe/agent-commit-tracker)
+1. 🚀 Published release [v2.0.0: Enterprise Edition — Risk Engine, Kill Switch, Quant Lab & 13-Node MCP Mesh](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB/releases/tag/v2.0.0) in [PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB)
+2. 🔒 Closed issue [#305](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB/issues/305) in [PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB)
+3. ❌ Closed PR [#304](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB/pull/304) in [PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB)
+4. 🗣 Commented on [#304](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB/pull/304#issuecomment-8048906051) in [PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB)
+5. ❌ Closed PR [#40](https://github.com/PelleNybe/agent-commit-tracker/pull/40) in [PelleNybe/agent-commit-tracker](https://github.com/PelleNybe/agent-commit-tracker)
 <!--END_SECTION:activity-->
 
 ---
